@@ -13,9 +13,6 @@ This project is a demonstration / educational tool. Security fixes are applied t
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, please **do not open a public GitHub issue**.
-
-Email: **khaliquezeeshan@gmail.com**
 
 Include:
 - A description of the vulnerability and its potential impact
